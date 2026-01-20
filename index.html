@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neon Snake</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="game-container">
+        <div class="ui-overlay">
+            <div class="header">
+                <h1>NEON SNAKE</h1>
+                <div class="scores">
+                    <div class="score-box">
+                        <span class="label">SCORE</span>
+                        <span id="score">0</span>
+                    </div>
+                    <div class="score-box">
+                        <span class="label">BEST</span>
+                        <span id="high-score">0</span>
+                    </div>
+                    <button id="pause-btn" class="icon-btn" aria-label="Pause Game">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <rect x="6" y="4" width="4" height="16"></rect>
+                            <rect x="14" y="4" width="4" height="16"></rect>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <div class="canvas-wrapper">
+                <canvas id="gameCanvas" width="400" height="400"></canvas>
+
+                <div id="start-screen" class="screen active">
+                    <h2>NEON SNAKE</h2>
+                    <div class="difficulty-selector">
+                        <p>Select Difficulty</p>
+                        <div class="difficulty-btns">
+                            <button class="diff-btn" data-speed="150">Easy</button>
+                            <button class="diff-btn active" data-speed="100">Medium</button>
+                            <button class="diff-btn" data-speed="60">Hard</button>
+                            <button class="diff-btn insane" data-speed="30">Insane</button>
+                        </div>
+                    </div>
+                    <button id="start-btn">START GAME</button>
+                </div>
+
+                <div id="pause-screen" class="screen">
+                    <h2>PAUSED</h2>
+                    <button id="resume-btn">RESUME</button>
+                </div>
+
+                <div id="game-over-screen" class="screen">
+                    <h2>GAME OVER</h2>
+                    <p>Final Score: <span id="final-score">0</span></p>
+                    <button id="restart-btn">TRY AGAIN</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
